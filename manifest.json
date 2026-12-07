@@ -1,7 +1,7 @@
 {
   "category": 5,
   "categoryName": "333 FPS",
-  "updatedAt": "2026-11-20T18:00:03.919Z",
+  "updatedAt": "2026-12-07T00:00:00.824Z",
   "maps": {
     "deathrun_kolor_v2": {
       "n": 1,
@@ -446,6 +446,12 @@
       "best": 8705,
       "at": "2026-02-03T06:26:14Z",
       "manifest": "maps/speedrun_pryda_v2/manifest.json"
+    },
+    "speedrun_triskelion_ruins_beta2": {
+      "n": 1,
+      "best": 11838,
+      "at": "2026-12-06T20:55:25.000Z",
+      "manifest": "maps/speedrun_triskelion_ruins_beta2/manifest.json"
     },
     "speedrun_several": {
       "n": 2,

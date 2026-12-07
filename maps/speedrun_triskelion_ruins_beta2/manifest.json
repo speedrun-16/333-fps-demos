@@ -1,0 +1,35 @@
+{
+  "map": "speedrun_triskelion_ruins_beta2",
+  "updatedAt": "2026-12-07T00:00:00.824Z",
+  "runs": [
+    {
+      "uid": "FJ1V56CI0",
+      "rid": 99381,
+      "hash": "df7eb7d108fbafdbdbe73b87d061fe16e980ba70084ff33c4fa0a92560526949",
+      "t": 11838,
+      "sid": "STEAM_0:1:535992651",
+      "at": "2026-12-06T20:55:25.000Z",
+      "zip": "00011838_STEAM_0_1_535992651_20261206-205525.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "speedrun_triskelion_ruins_beta2-20261206-#FJ1V56CI0.dem",
+          "off": 85,
+          "size": 169558
+        },
+        {
+          "type": "analysis",
+          "name": "speedrun_triskelion_ruins_beta2-20261206-#FJ1V56CI0.analysis.json",
+          "off": 169738,
+          "size": 420944
+        },
+        {
+          "type": "replay",
+          "name": "99381.replay.xz",
+          "off": 590727,
+          "size": 57308
+        }
+      ]
+    }
+  ]
+}
