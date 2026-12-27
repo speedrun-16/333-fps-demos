@@ -6,9 +6,9 @@ Map-level archive directory for the 333 FPS category.
 
 | Metric | Value |
 | :-- | --: |
-| Maps | 102 |
-| Archived PBs | 181 |
-| Latest Update | 2026-12-26 |
+| Maps | 103 |
+| Archived PBs | 182 |
+| Latest Update | 2026-12-27 |
 
 ## Structure
 
