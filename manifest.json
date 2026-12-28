@@ -1,7 +1,7 @@
 {
   "category": 5,
   "categoryName": "333 FPS",
-  "updatedAt": "2026-12-27T18:00:00.183Z",
+  "updatedAt": "2026-12-28T00:00:00.443Z",
   "maps": {
     "deathrun_kolor_v2": {
       "n": 1,
@@ -140,6 +140,12 @@
       "best": 8224,
       "at": "2026-06-07T12:51:28Z",
       "manifest": "maps/speedrun_tracer/manifest.json"
+    },
+    "speedrun_vantara2": {
+      "n": 1,
+      "best": 37615,
+      "at": "2026-12-27T19:26:23.000Z",
+      "manifest": "maps/speedrun_vantara2/manifest.json"
     },
     "deathrun_fusion_wild": {
       "n": 1,
