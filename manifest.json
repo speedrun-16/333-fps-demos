@@ -1,7 +1,7 @@
 {
   "category": 5,
   "categoryName": "333 FPS",
-  "updatedAt": "2026-12-28T00:00:00.443Z",
+  "updatedAt": "2026-12-28T18:00:00.585Z",
   "maps": {
     "deathrun_kolor_v2": {
       "n": 1,
@@ -185,8 +185,8 @@
     },
     "speedrun_620s": {
       "n": 1,
-      "best": 15297,
-      "at": "2026-12-23T19:39:53.000Z",
+      "best": 15266,
+      "at": "2026-12-28T16:25:15.000Z",
       "manifest": "maps/speedrun_620s/manifest.json"
     },
     "speedrun_alt_terassi": {
@@ -416,6 +416,12 @@
       "best": 11300,
       "at": "2025-10-18T17:59:35Z",
       "manifest": "maps/deathrun_forest2_final/manifest.json"
+    },
+    "speedrun_solivore": {
+      "n": 1,
+      "best": 31750,
+      "at": "2026-12-28T17:26:57.000Z",
+      "manifest": "maps/speedrun_solivore/manifest.json"
     },
     "speedrun_wander": {
       "n": 1,
