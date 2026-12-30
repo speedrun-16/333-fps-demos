@@ -1,7 +1,7 @@
 {
   "category": 5,
   "categoryName": "333 FPS",
-  "updatedAt": "2026-12-29T00:00:00.215Z",
+  "updatedAt": "2026-12-30T18:00:00.141Z",
   "maps": {
     "deathrun_kolor_v2": {
       "n": 1,
@@ -74,6 +74,12 @@
       "best": 9683,
       "at": "2026-07-15T12:01:16.000Z",
       "manifest": "maps/speedrun_w00dfun/manifest.json"
+    },
+    "speedrun_ephemera": {
+      "n": 1,
+      "best": 18901,
+      "at": "2026-12-30T15:47:12.000Z",
+      "manifest": "maps/speedrun_ephemera/manifest.json"
     },
     "speedrun_artakey_no_ramp": {
       "n": 1,
