@@ -6,9 +6,9 @@ Personal best demo archive for the 333 FPS category.
 
 | Metric | Value |
 | :-- | --: |
-| Maps | 106 |
-| Archived PBs | 185 |
-| Latest Update | 2026-12-30 |
+| Maps | 108 |
+| Archived PBs | 187 |
+| Latest Update | 2027-01-01 |
 
 ## Structure
 

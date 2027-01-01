@@ -1,0 +1,35 @@
+{
+  "map": "speedrun_celer",
+  "updatedAt": "2027-01-01T18:00:00.688Z",
+  "runs": [
+    {
+      "uid": "VXHVXV3D3",
+      "rid": 69761,
+      "hash": "b3b65c69be6ff70043fb9d0a27305cc9a1f0ef35dfd6ecb1f78ea47e88f7e930",
+      "t": 8399,
+      "sid": "STEAM_0:1:87291981",
+      "at": "2026-07-13T10:52:00.000Z",
+      "zip": "00008399_STEAM_0_1_87291981_20260713-105200.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "speedrun_celer-20260713-#VXHVXV3D3.dem",
+          "off": 68,
+          "size": 154974
+        },
+        {
+          "type": "analysis",
+          "name": "speedrun_celer-20260713-#VXHVXV3D3.analysis.json",
+          "off": 155120,
+          "size": 19908
+        },
+        {
+          "type": "replay",
+          "name": "69761.replay.xz",
+          "off": 175073,
+          "size": 44208
+        }
+      ]
+    }
+  ]
+}
