@@ -1,0 +1,35 @@
+{
+  "map": "speedrun_gladiel_beta1",
+  "updatedAt": "2027-01-02T12:00:00.443Z",
+  "runs": [
+    {
+      "uid": "6XUIBION9",
+      "rid": 103779,
+      "hash": "53e402482fa1c6ebdfdc8e5fd5e3987741035d6f8d6d130358bb69aa404f338b",
+      "t": 27212,
+      "sid": "STEAM_0:1:87291981",
+      "at": "2027-01-02T11:09:00.000Z",
+      "zip": "00027212_STEAM_0_1_87291981_20270102-110900.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "speedrun_gladiel_beta1-20270102-#6XUIBION9.dem",
+          "off": 76,
+          "size": 325002
+        },
+        {
+          "type": "analysis",
+          "name": "speedrun_gladiel_beta1-20270102-#6XUIBION9.analysis.json",
+          "off": 325164,
+          "size": 47264
+        },
+        {
+          "type": "replay",
+          "name": "103779.replay.xz",
+          "off": 372474,
+          "size": 132388
+        }
+      ]
+    }
+  ]
+}

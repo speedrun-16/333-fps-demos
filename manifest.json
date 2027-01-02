@@ -1,7 +1,7 @@
 {
   "category": 5,
   "categoryName": "333 FPS",
-  "updatedAt": "2027-01-01T18:00:00.857Z",
+  "updatedAt": "2027-01-02T12:00:00.443Z",
   "maps": {
     "deathrun_kolor_v2": {
       "n": 1,
@@ -285,6 +285,12 @@
       "at": "2026-06-02T07:20:56Z",
       "manifest": "maps/speedrun_eliterunnerz/manifest.json"
     },
+    "speedrun_evidenz2": {
+      "n": 1,
+      "best": 20187,
+      "at": "2027-01-02T11:47:35.000Z",
+      "manifest": "maps/speedrun_evidenz2/manifest.json"
+    },
     "speedrun_w00dfun_nw": {
       "n": 2,
       "best": 10304,
@@ -560,6 +566,12 @@
       "best": 22179,
       "at": "2026-11-16T16:39:53.000Z",
       "manifest": "maps/speedrun_df_kool_mini7/manifest.json"
+    },
+    "speedrun_gladiel_beta1": {
+      "n": 1,
+      "best": 27212,
+      "at": "2027-01-02T11:09:00.000Z",
+      "manifest": "maps/speedrun_gladiel_beta1/manifest.json"
     },
     "deathrun_fusion_ancient": {
       "n": 1,
